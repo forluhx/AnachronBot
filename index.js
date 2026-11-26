@@ -1,7 +1,9 @@
 require('dotenv').config();
 const { Client, GatewayIntentBits } = require('discord.js');
-const { regrasGeraisEmbed, regrasGameEmbed, regrasLoreEmbed } = require('./regras');
-const { guiaEmbed } = require('./guia');
+const { regrasGeraisEmbed, regrasGameEmbed, regrasLoreEmbed } = require('./mensagens/regras');
+const { guiaEmbed } = require('./mensagens/guia');
+const { perguntasEmbed, perguntasLoreEmbed } = require('./mensagens/perguntas');
+const { loreEmbed } = require('./mensagens/lore');
 
 const client = new Client({
     intents: [
@@ -30,6 +32,19 @@ client.on('messageCreate', async (message) => {
         await message.delete().catch(() => {});
 
         await message.channel.send({ embeds: [guiaEmbed] });
+    }
+
+    if (message.content === '!perguntas') {
+        await message.delete().catch(() => {});
+
+        await message.channel.send({ embeds: [perguntasEmbed] });
+        await message.channel.send({ embeds: [perguntasLoreEmbed] });
+    }
+
+    if (message.content === '!lore') {
+        await message.delete().catch(() => {});
+
+        await message.channel.send({ embeds: [loreEmbed] });
     }
 });
 

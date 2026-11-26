@@ -8,11 +8,11 @@ const regrasGeraisEmbed = new EmbedBuilder()
 .setDescription(
     'Onde os destinos se cruzam, a ordem precisa ser mantida. Sob o olhar dos deuses, cada escolha importa. __Leia com atenção as leis deste lugar.__\n\n' +
     '✦•┈๑⋅⋯ ✵⃝⃟✮ ⋯⋅๑┈•✦\n\n' +
-    '⤷ **˚Respeito ୭ ˎˊ˗**\n' +
+    '╰ **˚Respeito ୭ ˎˊ˗**\n' +
     'Respeite todos os membros, independentemente de suas opiniões ou identidades. Ofensas, provocações e preconceito não serão permitidos. __Mantenha uma boa convivência com todos.__\n\n' +
-    '⤷ **˚Divulgação ୭ ˎˊ˗**\n' +
+    '╰ **˚Divulgação ୭ ˎˊ˗**\n' +
     'É proibido divulgar outros servidores ou links privados sem a autorização da administração. Isso também inclui enviar convites diretamente aos membros por mensagens privadas.\n\n' +
-    '⤷ **˚Conteúdos +18 ୭ ˎˊ˗**\n' +
+    '╰ **˚Conteúdos +18 ୭ ˎˊ˗**\n' +
     'O servidor é destinado a pessoas de diferentes idades. Por isso, conteúdos sexuais, explícitos ou com violência gráfica são proibidos.\n\n' +
     '╰ **˚Spam ୭ ˎˊ˗**\n' +
     'É proibido enviar mensagens repetidas ou em excesso, fazer floods, ataques de raid ou qualquer outra ação que atrapalhe o funcionamento dos chats e das chamadas.\n\n' +
@@ -52,7 +52,7 @@ const regrasLoreEmbed = new EmbedBuilder()
 .setDescription(
     'Cada alma possui sua própria vontade e seus próprios limites. Respeite a história dos outros, pois nenhum destino deve ser decidido por mãos alheias.\n\n' +
     '✦•┈๑⋅⋯ ✵⃝⃟✮ ⋯⋅๑┈•✦\n\n' +
-    '⤷ **˚Hard RP ୭ ˎˊ˗**\n' +
+    '╰ **˚Hard RP ୭ ˎˊ˗**\n' +
     'O servidor segue a proposta de Hard RP. Por isso, mantenha a interpretação do seu personagem durante a história. Suas ações devem combinar com sua personalidade, seus conhecimentos, suas habilidades e suas limitações.\n\n' +
     '╰ **˚Ataques e Mortes ୭ ˎˊ˗**\n' +
     'É proibido atacar ou matar outro personagem sem um motivo dentro da história. Brigas e combates devem ter um contexto e fazer sentido na narrativa.\n\n' +
